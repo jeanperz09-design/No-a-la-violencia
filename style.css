@@ -1,0 +1,47 @@
+/* Colores llamativos para que se note el trabajo */
+body {
+    background-color: #FFD700; /* Un amarillo fuerte para que resalte */
+    font-family: 'Arial Black', sans-serif; /* Letra gruesa y grande */
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 50px; /* Letra muy grande */
+    color: #CC0000; /* Rojo vibrante */
+    text-shadow: 2px 2px #FFFFFF;
+}
+
+h2 {
+    font-size: 30px;
+    color: #00008B;
+}
+
+.imagen-contenedor img {
+    width: 80%; /* Imagen grande */
+    border: 10px solid white;
+    border-radius: 15px;
+    box-shadow: 0px 0px 20px rgba(0,0,0,0.5);
+}
+
+.enlaces {
+    background-color: #FFFFFF;
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+/* Estilo para tus 3 hipervínculos */
+.enlaces a {
+    font-size: 25px;
+    color: #FF4500;
+    text-decoration: underline;
+    display: block;
+    margin: 15px 0;
+}
+
+.enlaces a:hover {
+    color: #000000;
+    background-color: #FFFF00;
+}
